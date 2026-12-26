@@ -1,0 +1,16 @@
+BITS 64
+DEF rel
+TARGET uefi
+
+
+segment .executable
+uefi:
+    rsp -= 40
+    move [rdx += 64] -> rcx
+    loadEA [msg] -> rdx
+    call [rcx += 8]
+.stop:
+    jump .stop
+
+segment .data
+msg: defineWord utf16("Hello from Test OS!\a"), 0

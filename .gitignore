@@ -1,0 +1,12 @@
+*.exe
+*.bin
+*.obj
+*.o
+*.ilk
+*.pdb
+*.map
+
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
